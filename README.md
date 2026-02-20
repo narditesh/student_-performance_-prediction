@@ -15,7 +15,7 @@ The dataset monitors the academic performance of 1,000 students and analyzes the
    
    Modeling Preparation
    
-# 🛠️ Technologies Used
+# 🛠️ Tools
    Python
 
    Pandas
